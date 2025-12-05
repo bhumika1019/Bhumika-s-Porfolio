@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<!-- A girly avatar for Bhumika's portfolio, same everywhere -->
+<!-- You can use an avatar image from an online source, e.g. https://avatars.dicebear.com/ or https://ui-avatars.com/ -->
+<!-- Example avatar (Dicebear "Avataaars" female): -->
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Bhumika Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        :root {
+            --primary: #b621fe; /* purple */
+            --primary-grad: linear-gradient(90deg, #f857a6 0%, #b721ff 100%);
+            --primary-dark: #892bcc; /* deeper purple */
+            --background: #FFF1FB;
+            --text: #22223b;
+            --card-bg: #fff;
+            --accent: #FFBE0B;
+            --shadow: 0 4px 14px rgba(182,33,254,0.08), 0 1.5px 27px #f857a610;
+        }
+
+        body {
+            font-family: 'Segoe UI', 'Arial', sans-serif;
+            background: var(--background);
+            color: var(--text);
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background: var(--primary-grad);
+            color: #fff;
+            padding: 2.8rem 0 2.1rem 0;
+            text-align: center;
+            position: relative;
+        }
+
+        header h1 {
+            margin: 0 0 0.5rem 0;
+            font-size: 2.7rem;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-shadow: 0 2px 8px #b721ff33;
+        }
+
+        header h2 {
+            margin: 0 0 1.25rem 0;
+            font-weight: 400;
+            font-size: 1.25rem;
+            letter-spacing: 0.5px;
+        }
+
+        header .intro {
+            margin: 0 auto;
+            max-width: 600px;
+            font-size: 1.09rem;
+            color: #fceaff;
+            text-shadow: 0 1px 12px #b621fe13;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 2.5rem auto 0 auto;
+            padding: 0 1.5rem;
+            display: flex;
+            flex-direction: column;
+            gap: 2.8rem;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border-radius: 18px;
+            box-shadow: var(--shadow);
+            padding: 2.1rem;
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            gap: 2rem;
+        }
+
+        .card-col {
+            flex: 1;
+        }
+
+        .portrait {
+            width: 122px;
+            height: 122px;
+            background: linear-gradient(135deg,#f857a6 0%,#b721ff 100%);
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid #fff;
+            box-shadow: 0 4px 16px #d971ec24, 0 2.5px 18px #b621fe11;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: var(--primary-dark);
+        }
+
+        .section-title {
+            color: var(--primary-dark);
+            font-size: 1.55rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            letter-spacing: 0.5px;
+        }
+
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem 1.3rem;
+            padding: 0;
+            margin: 0;
+        }
+
+        .skill-chip {
+            background: linear-gradient(90deg,#f857a6 30%,#b721ff 100%);
+            color: #fff;
+            font-weight: 500;
+            padding: 0.48rem 1.35rem;
+            border-radius: 32px;
+            font-size: 1rem;
+            box-shadow: 0 1px 5px #d971ec11;
+            margin-bottom: 0.15rem;
+            border: none;
+            letter-spacing: 0.7px;
+        }
+
+        .contact-button {
+            background: #fff;
+            color: var(--primary-dark);
+            background-image: linear-gradient(90deg,#f857a6 30%, #b721ff 100%);
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-fill-color: transparent;
+            font-size: 1.19rem;
+            font-weight: 700;
+            padding: 0.68em 2.3em;
+            border-radius: 32px;
+            border: 2px solid #fff;
+            cursor: pointer;
+            margin-top: 1.6rem;
+            box-shadow: 0 2px 9px #f857a622;
+            transition: 
+                background 0.17s, 
+                color 0.17s, 
+                border-color 0.22s;
+        }
+
+        .contact-button:hover, .contact-button:focus {
+            background: linear-gradient(90deg,#f857a6 30%, #b721ff 100%);
+            color: #fff;
+            -webkit-text-fill-color: #fff;
+            border-color: #fff;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 3.5rem;
+            padding: 1.35rem 0;
+            font-size: 1.05rem;
+            background: #fae2ff;
+            color: #8d36b6;
+            border-top: 1.6px solid #e8c3ff;
+            letter-spacing: 0.5px;
+        }
+
+        @media (max-width: 700px) {
+            .container {
+                padding: 0 0.7rem;
+            }
+            .card {
+                flex-direction: column !important;
+                align-items: flex-start;
+                gap: 1.25rem;
+            }
+            .portrait {
+                align-self: center;
+            }
+        }
+
+        /* Avatar specific */
+        .avatar-img {
+            width: 122px;
+            height: 122px;
+            border-radius:50%;
+            border:3px solid #fff;
+            box-shadow: 0 3px 16px #f857a66c, 0 3px 24px #b721ff12;
+            object-fit: cover;
+            display:block;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Hi, I'm Bhumika</h1>
+        <h2>BCA Student &amp; Aspiring Developer</h2>
+        <div class="intro">
+            I'm passionate about learning new technologies and applying my skills in real-world projects. Currently pursuing my Bachelor of Computer Applications and gaining practical experience through an online internship.
+        </div>
+        <button class="contact-button" onclick="showContactForm()">Get In Touch</button>
+        <div style="margin-top:1.3rem;">
+            <!-- Updated avatar pic (use a vibrant avatar, e.g. via DiceBear) -->
+            <img src="bhumi.jpg" alt="Bhumika's avatar" class="avatar-img" >
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="about" class="card" style="background:linear-gradient(90deg, #fde3ff 0%, #fff 70%);">
+            <div class="card-col">
+                <div class="section-title">About Me</div>
+                <div>
+                    My name is Bhumika, and I'm in my final year of BCA.
+                    <br><br>
+                    I'm passionate about learning new technologies and applying my skills in real-world projects. I'm also completing an internship where I'm developing a project as part of my learning journey.
+                </div>
+            </div>
+            <div class="card-col" style="flex:0 0 auto;">
+                <img src="bhumi.jpg" alt=" Bhumika portrait" class="avatar-img">
+            </div>
+        </section>
+
+        <section id="skills" class="card" style="background:linear-gradient(90deg, #fff 0%, #f7ceff 100%);">
+            <div class="card-col">
+                <div class="section-title">Skills</div>
+                <div class="skills-list">
+                    <span class="skill-chip">HTML</span>
+                    <span class="skill-chip">CSS</span>
+                    <span class="skill-chip">JavaScript</span>
+                    <span class="skill-chip">Python</span>
+                    <span class="skill-chip">Java</span>
+                    <span class="skill-chip">SQL</span>
+                    <span class="skill-chip">Web Development</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        &copy; 2025 Bhumika. All Rights Reserved.
+    </footer>
+
+    <!-- Contact Modal -->
+    <div id="contact-modal" style="
+        display:none; 
+        position:fixed; 
+        top:0; left:0; 
+        width:100vw; 
+        height:100vh; 
+        background: rgba(248,87,166,0.25); 
+        align-items:center; 
+        justify-content:center;
+        z-index:10001;
+    ">
+        <div style="
+            background:#fff;
+            background-image: linear-gradient(120deg,#fae1fe 0%, #f6eaff 48%, #fff 100%);
+            padding:2.2rem 2.35rem;
+            border-radius:22px;
+            box-shadow:0 12px 60px #b721ff0e;
+            max-width: 370px;
+            width:94vw;
+            margin: 2rem auto;
+            position:relative;
+        ">
+            <button style="
+                position:absolute;top:0.7rem;right:0.7rem;
+                background:transparent;border:none;font-size:1.3rem;cursor:pointer;color:#8a26aa;
+            " onclick="hideContactForm()" title="Close">&times;</button>
+            <h2 style="margin-top:0; color:var(--primary-dark);">Contact Bhumika</h2>
+            <form id="contact-form" onsubmit="sendMessage(event)">
+                <label>
+                    <span style="display:block;margin-bottom:0.2em;color:#a44b9b;">Your Name</span>
+                    <input type="text" name="name" required style="width:100%;padding:0.5rem;border-radius:8px;border:1.3px solid #f857a676;margin-bottom:1.2em;">
+                </label>
+                <label>
+                    <span style="display:block;margin-bottom:0.2em;color:#a44b9b;">Your Email</span>
+                    <input type="email" name="email" required style="width:100%;padding:0.5rem;border-radius:8px;border:1.3px solid #f857a669;margin-bottom:1.2em;">
+                </label>
+                <label>
+                    <span style="display:block;margin-bottom:0.2em;color:#a44b9b;">Message</span>
+                    <textarea name="message" rows="4" required style="width:100%;padding:0.5rem;border-radius:8px;border:1.3px solid #b621fe39;resize:vertical;"></textarea>
+                </label>
+                <button type="submit" style="margin-top:1em;background:linear-gradient(90deg,#f857a6 30%,#b721ff 100%);color:#fff;padding:0.6em 1.7em;border:none;border-radius:32px;cursor:pointer;font-size:1.11rem;box-shadow:0 2px 13px #f857a618;">Send</button>
+            </form>
+            <div id="thank-you-msg" style="display:none;color:var(--primary-dark);margin-top:1.1rem;font-size:1.09em;"></div>
+        </div>
+    </div>
+
+    <script>
+        function showContactForm() {
+            document.getElementById('contact-modal').style.display = 'flex';
+            document.getElementById('thank-you-msg').style.display = 'none';
+            document.getElementById('contact-form').reset();
+            document.getElementById('contact-form').style.display = '';
+        }
+        function hideContactForm() {
+            document.getElementById('contact-modal').style.display = 'none';
+        }
+        function sendMessage(event) {
+            event.preventDefault();
+            // Demo - not sending anywhere - just show 'thank you'
+            document.getElementById('contact-form').style.display = 'none';
+            document.getElementById('thank-you-msg').textContent = "Thank you for reaching out! I'll get back to you soon.";
+            document.getElementById('thank-you-msg').style.display = 'block';
+        }
+        // Close modal on ESC
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') hideContactForm();
+        });
+        // Close modal on click outside
+        document.getElementById('contact-modal').addEventListener('click', function(e) {
+            if (e.target === this) hideContactForm();
+        });
+    </script>
+</body>
+</html>
+
